@@ -31,13 +31,13 @@ export default function Hero() {
     <section className="relative min-h-[110vh] sm:min-h-[140vh] w-full flex flex-col items-center justify-start overflow-hidden bg-bg-base">
 
       {/* ── Background video ── */}
-      <div className="absolute top-[15vh] sm:top-[20vh] left-0 w-full h-[95vh] sm:h-[120vh] z-0 pointer-events-none">
+      <div className="absolute top-[15vh] sm:top-[20vh] left-0 w-full h-[72vh] sm:h-[120vh] z-0 pointer-events-none">
         <video
           autoPlay
           loop
           muted
           playsInline
-          className="w-full h-full object-cover opacity-100"
+          className="w-full h-full object-contain sm:object-cover opacity-100"
           src={VIDEO_URL}
         />
         {/* Top gradient fade into bg-base */}
