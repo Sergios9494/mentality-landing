@@ -66,12 +66,12 @@ export default function CTA() {
       />
 
       {/* Content */}
-      <div className="relative z-10 py-40 md:py-52 px-6 md:px-16 lg:px-24 text-center">
+      <div className="relative z-10 py-28 sm:py-40 md:py-52 px-5 sm:px-8 md:px-16 lg:px-24 text-center">
 
         {/* Headline */}
         <motion.h2
-          className="text-[clamp(3rem,6.5vw,7rem)] font-light leading-[1.0] tracking-[-0.035em] text-white max-w-3xl mx-auto mb-5"
-          style={{ fontFamily: 'var(--font-display)' }}
+          className="font-light leading-[1.0] tracking-[-0.035em] text-white max-w-3xl mx-auto mb-4 sm:mb-5"
+          style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(2rem,6.5vw,7rem)' }}
           initial={reduce ? false : { opacity: 0, y: 28 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}

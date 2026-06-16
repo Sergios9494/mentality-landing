@@ -46,8 +46,8 @@ export default function Hero() {
 
       {/* ── Edge anchors ── */}
 
-      {/* Middle-right: language switcher pill */}
-      <div className="absolute right-6 md:right-10 top-1/2 -translate-y-1/2 z-20">
+      {/* Middle-right: language switcher pill — hidden on mobile to avoid overlap */}
+      <div className="hidden sm:block absolute right-6 md:right-10 top-1/2 -translate-y-1/2 z-20">
         <div className="flex flex-col items-center gap-[3px]">
           <button className="group px-3 py-1.5 rounded-full bg-white/40 backdrop-blur-md border border-black/[0.08] shadow-sm hover:bg-white/60 transition-all duration-200">
             <span className="text-[10px] font-medium tracking-widest text-zinc-500 uppercase leading-none block">
@@ -63,18 +63,18 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* Bottom-left: year */}
-      <div className="absolute bottom-8 left-6 md:left-10 z-20">
+      {/* Bottom-left: year — hidden on mobile */}
+      <div className="hidden sm:block absolute bottom-8 left-6 md:left-10 z-20">
         <span className="text-[10px] text-zinc-400 tracking-widest font-light">2024</span>
       </div>
 
-      {/* Bottom-right: descriptor */}
-      <div className="absolute bottom-8 right-6 md:right-10 z-20">
+      {/* Bottom-right: descriptor — hidden on mobile */}
+      <div className="hidden sm:block absolute bottom-8 right-6 md:right-10 z-20">
         <span className="text-[10px] text-zinc-400 tracking-widest font-light lowercase">mental health tools</span>
       </div>
 
       {/* ── Hero content ── */}
-      <div className="max-w-7xl w-full mx-auto px-8 md:px-16 lg:px-20 relative z-10 grid grid-cols-12 gap-x-4 md:gap-x-8 pt-[28vh] sm:pt-[30vh]">
+      <div className="max-w-7xl w-full mx-auto px-5 sm:px-8 md:px-16 lg:px-20 relative z-10 grid grid-cols-12 gap-x-4 md:gap-x-8 pt-[22vh] sm:pt-[30vh]">
         <div className="col-span-12 md:col-span-10 md:col-start-2">
 
           {/* Headline */}
@@ -82,7 +82,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-[clamp(2rem,5.5vw,5.5rem)] font-light leading-[1.08] tracking-[-0.03em] mb-8 md:mb-10"
+            className="text-[clamp(1.75rem,5.5vw,5.5rem)] font-light leading-[1.08] tracking-[-0.03em] mb-6 sm:mb-8 md:mb-10"
             style={{ fontFamily: 'var(--font-display)' }}
           >
             {/* "Remix:" accent */}
